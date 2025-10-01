@@ -1,11 +1,11 @@
 public class Main {
     public static void main(String[] args) {
         System.out.println("Задание 1");
-        double dog = 8;
+        var dog = 8.0;
         System.out.println(dog);
-        double cat = 3.6;
+        var cat = 3.6;
         System.out.println(cat);
-        double paper = 763789;
+        var paper = 763789;
         System.out.println(paper);
         System.out.println("Задание 2");
         dog = dog + 4;
