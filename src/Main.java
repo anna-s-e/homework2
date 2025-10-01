@@ -1,0 +1,62 @@
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Задание 1");
+        var dog = 8.0;
+        System.out.println(dog);
+        var cat = 3.6;
+        System.out.println(cat);
+        var paper = 763789;
+        System.out.println(paper);
+        System.out.println("Задание 2");
+        dog = dog + 4;
+        System.out.println(dog);
+        cat = cat + 4;
+        System.out.println(cat);
+        paper = paper + 4;
+        System.out.println(paper);
+        System.out.println("Задание 3");
+        dog = dog - 3.5;
+        System.out.println(dog);
+        cat = cat - 1.6;
+        System.out.println(cat);
+        paper = paper - 7639;
+        System.out.println(paper);
+        System.out.println("Задание 4");
+        var friend = 19;
+        System.out.println(friend);
+        friend = friend * 2;
+        System.out.println(friend);
+        friend = friend / 7;
+        System.out.println(friend);
+        System.out.println("Задание 5");
+        var frog = 3.5;
+        System.out.println(frog);
+        frog = frog * 10;
+        System.out.println(frog);
+        frog = frog / 3.5;
+        System.out.println(frog);
+        frog = frog + 4;
+        System.out.println(frog);
+        System.out.println("Задание 6");
+        var weight1 = 78.2;
+        System.out.println("Масса первого бойца " + weight1 + " кг");
+        var weight2 = 82.7;
+        System.out.println("Масса второго бойца " + weight2 + " кг");
+        var totalWeight = weight1 + weight2;
+        System.out.println("Общая масса двух бойцов " + totalWeight + " кг");
+        var weightDifference = weight2 - weight1;
+        System.out.println("Разница в массе между бойцами " + weightDifference + " кг");
+        System.out.println("Задание 7");
+        var remainder = weight2 % weight1;
+        System.out.println("Остаток от деления между двумя весами " + remainder);
+        System.out.println("Задание 8");
+        var totalNumberOfHours = 640;
+        var hours = 8;
+        var quantityOfPeople = totalNumberOfHours / hours;
+        System.out.println("Всего в компании работает " + quantityOfPeople + " человек");
+        var quantityOfPeople2 = quantityOfPeople + 94;
+        var totalNumberOfHours2 = quantityOfPeople2 * 8;
+        System.out.println("Если в компании работает " + quantityOfPeople2 + " человека, то всего " + totalNumberOfHours2 + " часов работы может быть поделено между сотрудниками");
+
+    }
+}
